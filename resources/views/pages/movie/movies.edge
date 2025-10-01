@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    @vite(['resources/js/app.js'])
+    @vite('resources/css/app.css')
+</head>
+<body>
+
+    <header>
+      <nav>
+        <a href="{{route('home')}}" class="text-lg text-purple-700 hover:opacity-40">Home</a>
+        <a href="{{route('movies.index')}}">Movies</a>
+      </nav>
+    </header>
+
+    <h1> Salut {{name}} </h1>
+</body>
+</html>
